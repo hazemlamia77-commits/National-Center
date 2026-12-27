@@ -1,0 +1,63 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "es2022"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    ".data/integration-afc1eaee-4e25-42ab-81dc-e32d8cf76664/next/types/**/*.ts",
+    ".data/integration-afc1eaee-4e25-42ab-81dc-e32d8cf76664/next/dev/types/**/*.ts",
+    ".data/browser-438acae8-2e36-4ce5-8c52-199155b3c18c/next/types/**/*.ts",
+    ".data/browser-438acae8-2e36-4ce5-8c52-199155b3c18c/next/dev/types/**/*.ts",
+    ".data/browser-b9a5044e-cbae-4fa4-8ce7-b7b040e0e584/next/types/**/*.ts",
+    ".data/browser-b9a5044e-cbae-4fa4-8ce7-b7b040e0e584/next/dev/types/**/*.ts",
+    ".data/browser-b8b56c7f-f9a7-47b4-aa95-ca92c024f044/next/types/**/*.ts",
+    ".data/browser-b8b56c7f-f9a7-47b4-aa95-ca92c024f044/next/dev/types/**/*.ts",
+    ".data/integration-9fcb73dd-7c17-4b55-95b1-b51c48e9f961/next/types/**/*.ts",
+    ".data/integration-9fcb73dd-7c17-4b55-95b1-b51c48e9f961/next/dev/types/**/*.ts",
+    ".data/browser-cd793802-7d7c-4820-82bf-f2a8e453b0d6/next/types/**/*.ts",
+    ".data/browser-cd793802-7d7c-4820-82bf-f2a8e453b0d6/next/dev/types/**/*.ts",
+    ".data/browser-d28eaaca-5d83-402b-9a5f-d7b8231e2cf4/next/types/**/*.ts",
+    ".data/browser-d28eaaca-5d83-402b-9a5f-d7b8231e2cf4/next/dev/types/**/*.ts",
+    ".data/browser-e4167e74-25b3-4995-af26-b677cf2e2783/next/types/**/*.ts",
+    ".data/browser-e4167e74-25b3-4995-af26-b677cf2e2783/next/dev/types/**/*.ts",
+    ".data/integration-37aaff81-49a8-4806-9302-27e54000682d/next/types/**/*.ts",
+    ".data/integration-37aaff81-49a8-4806-9302-27e54000682d/next/dev/types/**/*.ts",
+    ".data/browser-056f563a-da0b-4698-86f9-02d05097afc8/next/types/**/*.ts",
+    ".data/browser-056f563a-da0b-4698-86f9-02d05097afc8/next/dev/types/**/*.ts",
+    ".data/integration-99b72db9-8c1d-4f74-b28e-6288811697ff/next/types/**/*.ts",
+    ".data/integration-99b72db9-8c1d-4f74-b28e-6288811697ff/next/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
